@@ -1,0 +1,15 @@
+{
+  "name": "merge-sorted",
+  "version": "1.0.0",
+  "description": "Merge three sorted arrays without using any sort function",
+  "main": "src/merge.ts",
+  "scripts": {
+    "start": "bun run src/merge.ts",
+    "test": "bun test",
+    "test:coverage": "bun test --coverage"
+  },
+  "devDependencies": {
+    "@types/bun": "latest",
+    "typescript": "^5.4.5"
+  }
+}
