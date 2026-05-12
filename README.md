@@ -15,5 +15,5 @@ bun test
 ## Run Test coverage
 
 ```bash
-bun test
+bun test:coverages
 ```
